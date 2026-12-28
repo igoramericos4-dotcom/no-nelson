@@ -38,66 +38,11 @@ html {
 
 body {
   font-family: var(--font-body);
-  background: transparent;
+  background: var(--black-deep);
   color: var(--white);
   line-height: 1.6;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
-  position: relative;
-  min-height: 100vh;
-}
-
-/* ---------- Fixed site-wide background (PC + mobile) ---------- */
-.site-bg {
-  position: fixed;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  overflow: hidden;
-}
-
-.site-bg img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-  filter: grayscale(100%) contrast(1.12) brightness(0.75);
-  display: block;
-}
-
-.site-bg::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.35);
-  pointer-events: none;
-}
-
-/* Content above fixed bg */
-.header,
-.mobile-nav,
-main,
-.footer,
-.wa-float,
-.intro {
-  position: relative;
-  z-index: 1;
-}
-
-.intro {
-  z-index: 9999;
-}
-
-.header {
-  z-index: 1000;
-}
-
-.mobile-nav {
-  z-index: 999;
-}
-
-.wa-float {
-  z-index: 900;
 }
 
 img {
@@ -512,12 +457,11 @@ h3 { font-size: clamp(1.2rem, 2.5vw, 1.5rem); }
 /* ---------- Hero ---------- */
 .hero {
   position: relative;
-  min-height: 85vh;
+  min-height: 100vh;
   display: flex;
   align-items: center;
-  padding: 6.5rem 0 4rem;
+  padding: 8rem 0 6rem;
   overflow: hidden;
-  background: transparent;
 }
 
 .hero-bg {
@@ -603,10 +547,10 @@ h3 { font-size: clamp(1.2rem, 2.5vw, 1.5rem); }
 
 /* Priority care cards */
 .priority-block {
-  margin: 1.5rem 0;
-  padding: 1.2rem 1rem;
+  margin: 2.5rem 0;
+  padding: 2rem 1.5rem;
   border: 1px solid var(--red-border);
-  background: rgba(26, 26, 26, 0.82);
+  background: var(--gray-dark);
   position: relative;
 }
 
@@ -641,15 +585,21 @@ h3 { font-size: clamp(1.2rem, 2.5vw, 1.5rem); }
 
 .priority-cards {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 8px;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .priority-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 
 .priority-card {
   text-align: center;
-  padding: 0.85rem 0.4rem;
+  padding: 1.2rem 0.8rem;
   border: 1px solid var(--border);
-  background: rgba(10, 10, 10, 0.75);
+  background: var(--black);
 }
 
 .priority-card .pc-icon {
@@ -753,8 +703,7 @@ h3 { font-size: clamp(1.2rem, 2.5vw, 1.5rem); }
 
 /* ---------- Section Base ---------- */
 .section {
-  padding: 3.2rem 0;
-  background: rgba(0, 0, 0, 0.78);
+  padding: 5.5rem 0;
 }
 
 .section-header {
@@ -790,10 +739,9 @@ h3 { font-size: clamp(1.2rem, 2.5vw, 1.5rem); }
 
 .gallery-item {
   position: relative;
-  overflow: visible;
+  overflow: hidden;
   background: var(--gray);
   aspect-ratio: 1 / 1;
-  touch-action: manipulation;
 }
 
 .gallery-item img {
@@ -1207,15 +1155,11 @@ h3 { font-size: clamp(1.2rem, 2.5vw, 1.5rem); }
 }
 
 .booking-note {
-  margin-top: 0.9rem;
+  margin-top: 1.5rem;
   text-align: center;
-  font-size: 0.72rem;
-  line-height: 1.45;
+  font-size: 0.8rem;
+  line-height: 1.6;
   color: var(--gray-light);
-  max-width: 640px;
-  margin-left: auto;
-  margin-right: auto;
-  padding: 0 0.5rem;
 }
 
 /* ---------- Location ---------- */
@@ -1362,9 +1306,9 @@ h3 { font-size: clamp(1.2rem, 2.5vw, 1.5rem); }
 
 /* ---------- Footer ---------- */
 .footer {
-  background: rgba(0, 0, 0, 0.82);
+  background: var(--black);
   border-top: 1px solid var(--border);
-  padding: 3rem 0 5.5rem;
+  padding: 4rem 0 2rem;
 }
 
 .footer-grid {
@@ -1497,10 +1441,9 @@ h3 { font-size: clamp(1.2rem, 2.5vw, 1.5rem); }
 
 /* ---------- Page Hero (inner pages) ---------- */
 .page-hero {
-  padding: 6.5rem 0 2rem;
+  padding: 8rem 0 3rem;
   text-align: center;
   border-bottom: 1px solid var(--border);
-  background: rgba(0, 0, 0, 0.75);
 }
 
 .page-hero .label {
@@ -1619,10 +1562,10 @@ h1, h2,
 /* Citações em dourado */
 .quote-block {
   text-align: center;
-  padding: 2.2rem 1.5rem;
+  padding: 3.5rem 1.5rem;
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
-  background: rgba(26, 26, 26, 0.78);
+  background: var(--gray-dark);
 }
 
 .quote-block blockquote {
@@ -1972,14 +1915,12 @@ h1, h2,
 
 /* ---------- Notices compact (end of page) ---------- */
 .notices-end {
-  padding: 1.5rem 0 2rem;
-  background: rgba(0, 0, 0, 0.72);
+  padding: 2rem 0 3rem;
 }
 
 .priority-block {
   margin: 0 0 1rem;
   padding: 1.1rem 1rem;
-  background: rgba(26, 26, 26, 0.82);
 }
 
 .priority-block .pb-title {
@@ -1993,14 +1934,11 @@ h1, h2,
 }
 
 .priority-cards {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 8px;
+  gap: 0.6rem;
 }
 
 .priority-card {
   padding: 0.7rem 0.5rem;
-  background: rgba(10, 10, 10, 0.75);
 }
 
 .priority-card .pc-icon {
@@ -2099,64 +2037,12 @@ h1, h2,
 
 
 .gallery-grid--top3 {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
 }
-
-.gallery-grid--top3 .gallery-item {
-  aspect-ratio: 3 / 4;
-  overflow: visible;
-  touch-action: manipulation;
-  animation: top3-float 3.2s ease-in-out infinite;
-  transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1),
-              box-shadow 0.45s cubic-bezier(0.34, 1.56, 0.64, 1),
-              filter 0.35s ease;
-  will-change: transform;
-  border: 1px solid var(--border);
-}
-
-.gallery-grid--top3 .gallery-item:nth-child(2) {
-  animation-delay: 0.4s;
-}
-
-.gallery-grid--top3 .gallery-item:nth-child(3) {
-  animation-delay: 0.8s;
-}
-
-.gallery-grid--top3 .gallery-item img {
-  transition: filter 0.45s ease, transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
-}
-
-.gallery-grid--top3 .gallery-item:hover,
-.gallery-grid--top3 .gallery-item:active {
-  transform: translateY(-14px) scale(1.12);
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55), 0 0 24px rgba(255, 0, 0, 0.25);
-  z-index: 5;
-  animation-play-state: paused;
-}
-
-.gallery-grid--top3 .gallery-item:hover img,
-.gallery-grid--top3 .gallery-item:active img {
-  filter: grayscale(0%) contrast(1.08);
-  transform: scale(1.02);
-}
-
-@keyframes top3-float {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-6px); }
-}
-
 @media (max-width: 720px) {
   .gallery-grid--top3 {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 8px;
-  }
-
-  .gallery-grid--top3 .gallery-item figcaption {
-    font-size: 0.55rem;
-    letter-spacing: 0.06em;
-    padding: 0.35rem 0.3rem;
+    grid-template-columns: 1fr;
   }
 }
 .gallery-grid--full {
@@ -2230,7 +2116,6 @@ h1, h2,
   gap: 1rem;
   margin-top: 1.5rem;
   padding-top: 1.5rem;
-  padding-bottom: 0.5rem;
   border-top: 1px solid var(--border);
   font-size: 0.8rem;
   color: var(--gray-mid);
@@ -2250,171 +2135,4 @@ h1, h2,
 .dev-info a:hover { color: #ffffff; text-decoration: underline; }
 @media (max-width: 600px) {
   .dev-credit { flex-direction: column; text-align: center; }
-}
-
-/* ============================================
-   GLOBAL OVERRIDES — PC + MOBILE (equal layout)
-   Fixed bg, horizontal Top3 & Priority, compact
-   ============================================ */
-
-/* Ensure body never paints opaque black over fixed bg */
-body {
-  background: transparent !important;
-}
-
-/* Sections / blocks: semi-transparent so fixed bg shows through */
-.section,
-.reviews-section,
-.contact-page,
-.location-page,
-.sobre-page {
-  background: rgba(0, 0, 0, 0.78);
-}
-
-.page-hero {
-  background: rgba(0, 0, 0, 0.75);
-  padding: 6.5rem 0 2rem;
-}
-
-.quote-block {
-  background: rgba(26, 26, 26, 0.78);
-  padding: 2.2rem 1.5rem;
-}
-
-.footer {
-  background: rgba(0, 0, 0, 0.82) !important;
-  padding: 3rem 0 5.5rem !important;
-}
-
-.how-to,
-.info-block,
-.payment-card,
-.service-category,
-.form-card,
-.contact-item {
-  background: rgba(26, 26, 26, 0.8);
-}
-
-/* TOP 3 always 3 columns — kill any vertical stack */
-.gallery-grid--top3 {
-  display: grid !important;
-  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-  gap: 16px;
-}
-
-@media (max-width: 720px) {
-  .gallery-grid--top3 {
-    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-    gap: 8px !important;
-  }
-}
-
-/* Priority always 3 columns */
-.priority-cards {
-  display: grid !important;
-  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-  gap: 8px !important;
-}
-
-/* Compact section spacing */
-.section {
-  padding: 3.2rem 0;
-}
-
-.section-header {
-  margin-bottom: 2rem;
-}
-
-.hero {
-  min-height: 85vh;
-  padding: 6.5rem 0 4rem;
-}
-
-@media (max-width: 720px) {
-  .hero {
-    min-height: 78vh;
-    padding: 6rem 0 3.5rem;
-  }
-
-  .section {
-    padding: 2.4rem 0;
-  }
-
-  .page-hero {
-    padding: 5.5rem 0 1.6rem;
-  }
-}
-
-/* Sobre nós compact grid */
-.sobre-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.25rem 1.5rem;
-}
-
-.sobre-grid .info-block,
-.sobre-grid .contact-item {
-  margin: 0;
-  padding: 1rem 1.1rem;
-  border: 1px solid var(--border);
-}
-
-.sobre-map {
-  grid-column: 1 / -1;
-}
-
-.sobre-map .map-container {
-  height: 280px;
-  margin-bottom: 1rem;
-}
-
-.sobre-payments {
-  grid-column: 1 / -1;
-  margin-top: 0.5rem;
-}
-
-@media (max-width: 720px) {
-  .sobre-grid {
-    grid-template-columns: 1fr;
-    gap: 1rem;
-  }
-
-  .sobre-map .map-container {
-    height: 220px;
-  }
-}
-
-/* Reduce location/contact page bottom padding */
-.location-page,
-.contact-page,
-.sobre-page {
-  padding-top: 0;
-  padding-bottom: 2.5rem;
-}
-
-/* WhatsApp float: keep clear of ItechMZ email */
-.wa-float {
-  bottom: 1.5rem;
-  right: 1.5rem;
-}
-
-@media (max-width: 720px) {
-  .wa-float {
-    bottom: 1.2rem;
-    right: 1.2rem;
-  }
-
-  .footer {
-    padding-bottom: 6rem !important;
-  }
-}
-
-/* Touch-friendly active on priority cards */
-.priority-card {
-  touch-action: manipulation;
-  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
-}
-
-.priority-card:active {
-  transform: scale(1.06);
 }
