@@ -2418,3 +2418,11 @@ body {
 .priority-card:active {
   transform: scale(1.06);
 }
+
+/* Rodapé simplificado: frase, contactos e créditos */
+.footer { text-align: center; padding-bottom: calc(6.5rem + env(safe-area-inset-bottom, 0px)) !important; }
+.footer-quote { color: var(--white); font-size: 1.05rem; line-height: 1.6; margin-bottom: 1.2rem; }
+.footer-contact a { overflow-wrap: anywhere; }
+.footer-contact p a { display: inline-block; }
+.footer-contact .footer-social { justify-content: center; margin-top: 0.8rem; }
+.footer-contact .footer-social a { display: flex; margin-bottom: 0; }
