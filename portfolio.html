@@ -24,6 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/portfolio.css">
 </head>
 <body>
 
@@ -66,7 +67,7 @@
     <a href="agendamento.html" class="btn">Agendar Agora</a>
   </div>
 
-  <main class="services-page">
+  <main class="services-page portfolio-page">
     <div class="page-hero">
       <div class="container">
         <p class="label">Galeria</p>
@@ -75,75 +76,54 @@
       </div>
     </div>
 
-    <div class="quote-block reveal">
-      <div class="quote-line" aria-hidden="true"></div>
-      <blockquote>«Mais que um corte, é autoestima!»</blockquote>
-      <cite>No Nelson Barbershop</cite>
-    </div>
-
     <section class="section">
       <div class="container">
-        <div class="gallery-grid gallery-grid--full">
-          <figure class="gallery-item reveal">
-            <img src="assets/galeria-1.jpg" alt="Corte com desenho na nuca" loading="lazy" width="800" height="1000">
-            <figcaption>Desenho na nuca</figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <img src="assets/galeria-2.jpg" alt="Corte com desenho em V na nuca" loading="lazy" width="800" height="1000">
-            <figcaption>Design em V</figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <img src="assets/galeria-3.jpg" alt="Fade baixo com top texturizado" loading="lazy" width="800" height="1000">
-            <figcaption>Fade baixo</figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <img src="assets/galeria-4.jpg" alt="Corte com linhas de design lateral" loading="lazy" width="800" height="1000">
-            <figcaption>Linhas de design</figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <img src="assets/galeria-5.jpg" alt="Fade com cabelo crespo texturizado" loading="lazy" width="800" height="1000">
-            <figcaption>Fade texturizado</figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <img src="assets/galeria-6.jpg" alt="Tranças com design e barba alinhada" loading="lazy" width="800" height="1000">
-            <figcaption>Tranças + design</figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <img src="assets/galeria-7.jpg" alt="Corte afro alto com fade lateral" loading="lazy" width="800" height="1000">
-            <figcaption>Afro texturizado</figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <img src="assets/galeria-8.jpg" alt="Fade na nuca com top crespo" loading="lazy" width="800" height="1000">
-            <figcaption>Nuca limpa</figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <img src="assets/galeria-9.jpg" alt="Mid fade com top crespo" loading="lazy" width="800" height="1000">
-            <figcaption>Mid fade</figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <img src="assets/galeria-10.jpg" alt="Tranças cornrows com fade" loading="lazy" width="800" height="1000">
-            <figcaption>Cornrows</figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <img src="assets/galeria-11.jpg" alt="Low fade com top afro" loading="lazy" width="800" height="1000">
-            <figcaption>Low fade afro</figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <img src="assets/galeria-12.jpg" alt="Fade com desenho em V na nuca" loading="lazy" width="800" height="1000">
-            <figcaption>Design na nuca</figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <img src="assets/galeria-13.jpg" alt="Taper fade com barba alinhada" loading="lazy" width="800" height="1000">
-            <figcaption>Taper + barba</figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <img src="assets/galeria-14.jpg" alt="Mid fade com top cacheado e barba" loading="lazy" width="800" height="1000">
-            <figcaption>Mid fade + barba</figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <img src="assets/galeria-15.jpg" alt="Low fade com top cacheado" loading="lazy" width="800" height="1000">
-            <figcaption>Low fade cacheado</figcaption>
-          </figure>
+        <div class="pf-grid">
+          <a class="pf-item" href="assets/galeria-1.jpg" data-name="Desenho na nuca" aria-label="Ampliar: Desenho na nuca">
+            <img src="assets/galeria-1.jpg" alt="Corte com desenho na nuca" loading="lazy" width="800" height="800">
+          </a>
+          <a class="pf-item" href="assets/galeria-2.jpg" data-name="Design em V" aria-label="Ampliar: Design em V">
+            <img src="assets/galeria-2.jpg" alt="Corte com desenho em V na nuca" loading="lazy" width="800" height="800">
+          </a>
+          <a class="pf-item" href="assets/galeria-3.jpg" data-name="Fade baixo" aria-label="Ampliar: Fade baixo">
+            <img src="assets/galeria-3.jpg" alt="Fade baixo com top texturizado" loading="lazy" width="800" height="800">
+          </a>
+          <a class="pf-item" href="assets/galeria-4.jpg" data-name="Linhas de design" aria-label="Ampliar: Linhas de design">
+            <img src="assets/galeria-4.jpg" alt="Corte com linhas de design lateral" loading="lazy" width="800" height="800">
+          </a>
+          <a class="pf-item" href="assets/galeria-5.jpg" data-name="Fade texturizado" aria-label="Ampliar: Fade texturizado">
+            <img src="assets/galeria-5.jpg" alt="Fade com cabelo crespo texturizado" loading="lazy" width="800" height="800">
+          </a>
+          <a class="pf-item" href="assets/galeria-6.jpg" data-name="Tranças + design" aria-label="Ampliar: Tranças + design">
+            <img src="assets/galeria-6.jpg" alt="Tranças com design e barba alinhada" loading="lazy" width="800" height="800">
+          </a>
+          <a class="pf-item" href="assets/galeria-7.jpg" data-name="Afro texturizado" aria-label="Ampliar: Afro texturizado">
+            <img src="assets/galeria-7.jpg" alt="Corte afro alto com fade lateral" loading="lazy" width="800" height="800">
+          </a>
+          <a class="pf-item" href="assets/galeria-8.jpg" data-name="Nuca limpa" aria-label="Ampliar: Nuca limpa">
+            <img src="assets/galeria-8.jpg" alt="Fade na nuca com top crespo" loading="lazy" width="800" height="800">
+          </a>
+          <a class="pf-item" href="assets/galeria-9.jpg" data-name="Mid fade" aria-label="Ampliar: Mid fade">
+            <img src="assets/galeria-9.jpg" alt="Mid fade com top crespo" loading="lazy" width="800" height="800">
+          </a>
+          <a class="pf-item" href="assets/galeria-10.jpg" data-name="Cornrows" aria-label="Ampliar: Cornrows">
+            <img src="assets/galeria-10.jpg" alt="Tranças cornrows com fade" loading="lazy" width="800" height="800">
+          </a>
+          <a class="pf-item" href="assets/galeria-11.jpg" data-name="Low fade afro" aria-label="Ampliar: Low fade afro">
+            <img src="assets/galeria-11.jpg" alt="Low fade com top afro" loading="lazy" width="800" height="800">
+          </a>
+          <a class="pf-item" href="assets/galeria-12.jpg" data-name="Design na nuca" aria-label="Ampliar: Design na nuca">
+            <img src="assets/galeria-12.jpg" alt="Fade com desenho em V na nuca" loading="lazy" width="800" height="800">
+          </a>
+          <a class="pf-item" href="assets/galeria-13.jpg" data-name="Taper + barba" aria-label="Ampliar: Taper + barba">
+            <img src="assets/galeria-13.jpg" alt="Taper fade com barba alinhada" loading="lazy" width="800" height="800">
+          </a>
+          <a class="pf-item" href="assets/galeria-14.jpg" data-name="Mid fade + barba" aria-label="Ampliar: Mid fade + barba">
+            <img src="assets/galeria-14.jpg" alt="Mid fade com top cacheado e barba" loading="lazy" width="800" height="800">
+          </a>
+          <a class="pf-item" href="assets/galeria-15.jpg" data-name="Low fade cacheado" aria-label="Ampliar: Low fade cacheado">
+            <img src="assets/galeria-15.jpg" alt="Low fade com top cacheado" loading="lazy" width="800" height="800">
+          </a>
         </div>
 
         <div style="text-align:center; margin-top:3rem;" class="reveal">
@@ -151,6 +131,19 @@
         </div>
       </div>
     </section>
+    <div class="quote-block reveal">
+      <div class="quote-line" aria-hidden="true"></div>
+      <blockquote>«Mais que um corte, é autoestima!»</blockquote>
+      <cite>No Nelson Barbershop</cite>
+    </div>
+
+    <dialog class="pf-box" aria-label="Foto ampliada">
+      <button type="button" class="pf-close" aria-label="Fechar">&times;</button>
+      <img alt="">
+      <p aria-live="polite"></p>
+      <button type="button" class="pf-prev" aria-label="Foto anterior">&lsaquo;</button>
+      <button type="button" class="pf-next" aria-label="Próxima foto">&rsaquo;</button>
+    </dialog>
   </main>
 
   <footer class="footer">
@@ -188,5 +181,6 @@
   </a>
 
   <script src="js/main.js"></script>
+  <script src="js/portfolio.js"></script>
 </body>
 </html>
